@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的宣傳頁面 | My Promo Page</title>
+    <meta name="description" content="歡迎來到我的個人宣傳頁面，這裡有最新的資訊與作品展示。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">店家名稱</a>
+            <ul class="nav-links">
+                <li><a href="#hero">首頁</a></li>
+                <li><a href="#about">關於</a></li>
+                <li><a href="#gallery">展示</a></li>
+                <li><a href="#contact">聯絡</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">展現您的獨特價值</h1>
+            <p class="fade-in-up delay-1">在這裡輸入您的宣傳標語，吸引訪客的目光。</p>
+            <a href="#about" class="btn btn-primary fade-in-up delay-2">了解更多</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2>關於我們</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text scroll-reveal-left">
+                    <h3>這裡可以放置您的主要宣傳資訊</h3>
+                    <p>這是一個完美的段落，用來詳細描述您的產品、服務或個人簡介。您可以自由編輯這段文字，講述您的故事。</p>
+                    <p>支援多段落文字，讓您的資訊傳達更完整。配合右側的圖片，能達到更好的視覺效果。</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> 特點一：高品質展示</li>
+                        <li><i class="fas fa-check-circle"></i> 特點二：響應式設計</li>
+                        <li><i class="fas fa-check-circle"></i> 特點三：容易客製化</li>
+                    </ul>
+                </div>
+                <!-- Placeholder for About Image -->
+                <div class="about-image scroll-reveal-right">
+                   <div class="img-placeholder">
+                        <i class="fas fa-image"></i>
+                        <span>請放入 promo1.jpg</span>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>精彩展示</h2>
+                <div class="underline"></div>
+                <p class="subtitle">瀏覽我們的精選圖片與案例</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item fade-in-item">
+                    <div class="img-placeholder-card">
+                        <i class="fas fa-photo-video"></i>
+                        <span>圖片 1</span>
+                    </div>
+                    <div class="overlay">
+                        <h4>項目名稱 1</h4>
+                        <p>簡短說明</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item fade-in-item">
+                    <div class="img-placeholder-card">
+                        <i class="fas fa-photo-video"></i>
+                        <span>圖片 2</span>
+                    </div>
+                    <div class="overlay">
+                        <h4>項目名稱 2</h4>
+                        <p>簡短說明</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item fade-in-item">
+                    <div class="img-placeholder-card">
+                        <i class="fas fa-photo-video"></i>
+                        <span>圖片 3</span>
+                    </div>
+                    <div class="overlay">
+                        <h4>項目名稱 3</h4>
+                        <p>簡短說明</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>聯絡資訊</h2>
+                <p>有任何問題或合作意願嗎？歡迎隨時聯繫我們！</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-line"></i></a>
+                    <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="copyright">
+                    &copy; 2025 BrandName. All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
